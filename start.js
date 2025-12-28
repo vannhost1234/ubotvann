@@ -231,7 +231,7 @@ function backButtons() {
         } catch {}
       }
     },
-    new CallbackQuery()
+    CallbackQuery()
   );
 
   client.connect();
